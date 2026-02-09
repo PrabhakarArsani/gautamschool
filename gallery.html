@@ -1,0 +1,808 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Gautam Public School</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="images/Logo.jpg" alt="Gautam Public School Logo" class="logo">
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="gallery.html" class="nav-link active">Gallery</a>
+                <a href="curriculum.html" class="nav-link">Curriculum</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Gallery</h1>
+            <p>Capturing Moments of Excellence and Joy</p>
+        </div>
+    </section>
+
+    <!-- Gallery Filter -->
+    <section class="gallery-filter">
+        <div class="container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="classroom">Classroom Activities</button>
+                <button class="filter-btn" data-filter="indoor">Indoor Games</button>
+                <button class="filter-btn" data-filter="outdoor">Outdoor Games</button>
+                <button class="filter-btn" data-filter="election">Election Day</button>
+                <button class="filter-btn" data-filter="redcolor">Red Color Day</button>
+                <button class="filter-btn" data-filter="independence">Independence Day</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Grid -->
+    <main class="main-content">
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-grid">
+                    <!-- Classroom Activities -->
+                    <div class="gallery-item" data-category="classroom">
+                        <img src="images/class room activities/ERYA1375.JPG" alt="Classroom Activity" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Classroom Activities</h3>
+                            <p>Engaging learning experiences</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="classroom">
+                        <img src="images/class room activities/GHRA3698.JPG" alt="Classroom Activity" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Interactive Learning</h3>
+                            <p>Students actively participating</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="classroom">
+                        <img src="images/class room activities/KMEO6993.JPG" alt="Classroom Activity" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Classroom Engagement</h3>
+                            <p>Hands-on learning activities</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="classroom">
+                        <img src="images/class room activities/VDEM5472.JPG" alt="Classroom Activity" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Learning Together</h3>
+                            <p>Collaborative classroom activities</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="classroom">
+                        <img src="images/class room activities/VZWL9848.JPG" alt="Classroom Activity" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Creative Classroom</h3>
+                            <p>Students exploring new concepts</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Indoor Games -->
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/AUBV4444.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Indoor Games</h3>
+                            <p>Fun and engaging indoor activities</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/BIDS0762.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Indoor Activities</h3>
+                            <p>Students enjoying indoor games</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/CBXM7192.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Game Time</h3>
+                            <p>Learning through play</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/DBET9529.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Indoor Fun</h3>
+                            <p>Exciting indoor game sessions</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/DXEN9412.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Playful Learning</h3>
+                            <p>Students having fun with games</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/EJTC4607.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Indoor Sports</h3>
+                            <p>Active indoor game sessions</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/FZWR1165.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Team Games</h3>
+                            <p>Collaborative indoor activities</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Election Day -->
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/AEDF5047.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Election Day</h3>
+                            <p>Democracy in action at school</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/AGFZ2794.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Student Elections</h3>
+                            <p>Students participating in elections</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/AGSX7343.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Voting Process</h3>
+                            <p>Learning about democracy</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/AUQN6348.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Election Activities</h3>
+                            <p>Students casting their votes</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/BBQS9994.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Democratic Process</h3>
+                            <p>Understanding electoral systems</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/BGXO0563.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Election Day Celebration</h3>
+                            <p>Students engaged in voting</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/CDJC9768.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Student Democracy</h3>
+                            <p>Active participation in elections</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/CIPD7533.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Election Experience</h3>
+                            <p>Learning about civic responsibility</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Red Color Day -->
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/AGFZ2794.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Red Color Day</h3>
+                            <p>Celebrating red color theme</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/AUQF9275.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Color Day Celebration</h3>
+                            <p>Students dressed in red</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/BJSE8515.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Red Theme Day</h3>
+                            <p>Fun and colorful celebration</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/BKKH0066.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Color Learning</h3>
+                            <p>Learning through colors</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/BMXL7239.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Red Day Activities</h3>
+                            <p>Students celebrating red color</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/BVXQ5666.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Colorful Day</h3>
+                            <p>Bright and vibrant celebration</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/CWCU0726.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Red Celebration</h3>
+                            <p>Students enjoying color day</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/DRRJ0235.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Theme Day Fun</h3>
+                            <p>Learning with colors</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- More images from each category -->
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/GZNC6757.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Indoor Activities</h3>
+                            <p>Engaging indoor game sessions</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="indoor">
+                        <img src="images/indoor games/HKNH1286.JPG" alt="Indoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Active Games</h3>
+                            <p>Students playing indoor games</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/COYW0636.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Election Participation</h3>
+                            <p>Students actively voting</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="election">
+                        <img src="images/electionday/CQEG1589.JPG" alt="Election Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Voting Day</h3>
+                            <p>Students learning about democracy</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/DZKS3851.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Red Day Fun</h3>
+                            <p>Colorful celebration activities</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="redcolor">
+                        <img src="images/redcolorday/EALI2828.JPG" alt="Red Color Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Color Theme</h3>
+                            <p>Students dressed in theme colors</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Outdoor Games -->
+                    <div class="gallery-item" data-category="outdoor">
+                        <img src="images/Outdoor games/WhatsApp Image 2025-12-18 at 13.00.47.jpeg" alt="Outdoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Outdoor Games</h3>
+                            <p>Students enjoying outdoor activities</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="outdoor">
+                        <img src="images/Outdoor games/WhatsApp Image 2025-12-18 at 13.00.48.jpeg" alt="Outdoor Games" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Outdoor Fun</h3>
+                            <p>Active play in the playground</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Independence Day -->
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.00.59.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Independence Day</h3>
+                            <p>Flag hoisting ceremony</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.01.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Patriotic Celebrations</h3>
+                            <p>Students celebrating the nation</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.02.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Cultural Performances</h3>
+                            <p>Students performing patriotic programs</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.04.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Tricolor Decorations</h3>
+                            <p>Campus decorated in tricolor theme</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.05.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Celebration Moments</h3>
+                            <p>Memorable Independence Day moments</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- More Independence Day photos -->
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.18.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Independence Day Parade</h3>
+                            <p>Students marching with pride</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.19 (1).jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Patriotic Spirit</h3>
+                            <p>Students celebrating together</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.19.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Flag Salute</h3>
+                            <p>Honouring the national flag</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.20.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Stage Performances</h3>
+                            <p>Patriotic songs and dances</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.21.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Audience Participation</h3>
+                            <p>Parents and students together</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.26.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>National Pride</h3>
+                            <p>Celebrating our nation's freedom</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Additional Independence Day photos -->
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.45.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Cultural Events</h3>
+                            <p>Students showcasing talents</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.01.49.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Patriotic Songs</h3>
+                            <p>Melodies of freedom</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.07.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Flag Waving</h3>
+                            <p>Children waving the tricolor</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.08.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Group Photo</h3>
+                            <p>Capturing memories together</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.09 (1).jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>School Assembly</h3>
+                            <p>Special Independence Day assembly</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.09.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Stage Program</h3>
+                            <p>Students performing with enthusiasm</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Final set of Independence Day photos -->
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.10.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>National Anthem</h3>
+                            <p>Students singing together</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.11 (1).jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Classroom Moments</h3>
+                            <p>Patriotic decorations in class</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.11.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Poster Making</h3>
+                            <p>Students creating patriotic posters</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.12.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Tricolor Flags</h3>
+                            <p>Students holding flags proudly</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.13 (1).jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Patriotic Art</h3>
+                            <p>Creative artwork for the day</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.13.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Celebration Crowd</h3>
+                            <p>Entire school gathered for the event</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Closing Independence Day set -->
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.14.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Outdoor Celebration</h3>
+                            <p>Students gathered in the school ground</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.15.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Flag Decorations</h3>
+                            <p>Decorated stage and campus</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.02.16.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Joyful Moments</h3>
+                            <p>Students celebrating with smiles</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.13.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Morning Assembly</h3>
+                            <p>Beginning the day with prayers</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.15.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>School Band</h3>
+                            <p>Band performance during the celebration</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.16.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Group Activities</h3>
+                            <p>Students participating in group events</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <!-- Last Independence Day images -->
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.20 (1).jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Cheerful Crowd</h3>
+                            <p>Students and staff enjoying the event</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.20.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Performance Stage</h3>
+                            <p>Beautifully decorated performance area</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.22.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Patriotic Costumes</h3>
+                            <p>Students dressed as national leaders</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.23 (1).jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Audience View</h3>
+                            <p>Audience watching the performances</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.23.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>School Campus</h3>
+                            <p>Campus decorated for Independence Day</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-category="independence">
+                        <img src="images/indepedence day/WhatsApp Image 2025-12-18 at 13.06.29.jpeg" alt="Independence Day" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h3>Closing Ceremony</h3>
+                            <p>End of the Independence Day program</p>
+                            <i class="fas fa-search-plus gallery-zoom"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Video Gallery -->
+        <section class="video-gallery">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Video Gallery</h2>
+                    <p>Watch our students in action</p>
+                </div>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <div class="video-container">
+                            <video controls poster="images/chairman.jpg">
+                                <source src="images/english_video.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <div class="video-overlay">
+                                <h3>English Language Program</h3>
+                                <p>Special focus on communication skills</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="video-item">
+                        <div class="video-container">
+                            <video controls poster="images/chairman.jpg">
+                                <source src="images/telugu_video.mp4" type="video/mp4">
+                                Your browser does not support the video tag.
+                            </video>
+                            <div class="video-overlay">
+                                <h3>Telugu Language Program</h3>
+                                <p>Cultural language learning</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="gallery-cta">
+            <div class="container">
+                <h2>Experience Our School</h2>
+                <p>Schedule a visit to see our facilities and meet our students</p>
+                <a href="contact.html" class="cta-button">Schedule a Visit</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal for Image Zoom -->
+    <div class="modal" id="imageModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img src="" alt="" id="modalImage">
+            <div class="modal-caption">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDescription"></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/Logo.jpg" alt="Gautam Public School Logo" class="logo">
+                    </div>
+                    <p>Learn to Excel - Preparing students for the future</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="curriculum.html">Curriculum</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p>5-4-1088, Rajappanagar, Near Subhadranagar Bus Stop</p>
+                    <p>Vanasthalipuram, Hyderabad, Telangana</p>
+                    <p>📞 903092 7373, 903092 7474</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Gautam Public School. All rights reserved. | Designed by <a href="https://www.yuvisoft.com" target="_blank" rel="noopener noreferrer">Yuvisoft</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="gallery-script.js"></script>
+</body>
+</html>
